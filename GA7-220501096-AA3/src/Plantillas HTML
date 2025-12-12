@@ -1,0 +1,3 @@
+<h1>Módulo de Registro de Usuarios</h1>
+<a th:href="@{/formulario}">Registrar Usuario</a>
+<a th:href="@{/listado}">Ver Listado</a>
